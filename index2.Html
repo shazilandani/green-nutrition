@@ -1,0 +1,258 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Akili Green Nutrition Group | Professional Nutrition Consulting</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<style>
+:root { --primary:#064e3b; --accent:#10b981; --dark:#0f172a; --light:#f8fafc; --text:#334155; }
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif;scroll-behavior:smooth;}
+body{line-height:1.6;background:#ffffff;color:var(--text);}
+section{padding:100px 8%;margin-top:80px;}
+h1,h2,h3{color:var(--dark);}
+.btn{display:inline-block;padding:14px 32px;border-radius:50px;text-decoration:none;font-weight:600;transition:0.3s;}
+.btn-primary{background:var(--accent);color:white;}
+.btn-primary:hover{background:#059669;}
+.bg-light{background:var(--light);}
+.center{text-align:center;margin-bottom:60px;}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:40px;}
+.card{background:white;padding:35px;border-radius:20px;box-shadow:0 15px 40px rgba(0,0,0,0.05);transition:0.3s;opacity:0;transform:translateY(40px);animation:fadeUp 0.8s ease forwards;}
+.card:hover{transform:translateY(-8px);}
+@keyframes fadeUp{to{opacity:1;transform:translateY(0);}}
+header{position:fixed;width:100%;top:0;background:white;padding:20px 8%;display:flex;justify-content:space-between;align-items:center;box-shadow:0 5px 20px rgba(0,0,0,0.05);z-index:1000;}
+.logo{font-size:24px;font-weight:800;color:var(--primary);text-decoration:none; display:flex; align-items:center; gap:10px;}
+.logo img {height: 40px; border-radius: 5px;}
+.menu-toggle{display:flex;flex-direction:column;cursor:pointer;gap:5px;}
+.menu-toggle span{width:28px;height:3px;background:var(--dark);border-radius:3px;}
+#sidebar{position:fixed;top:0;right:-260px;width:250px;height:100%;background:var(--primary);display:flex;flex-direction:column;padding-top:100px;transition:0.4s;z-index:999;}
+#sidebar a{color:white;text-decoration:none;padding:15px 30px;font-weight:600;}
+#sidebar a:hover{background:rgba(255,255,255,0.1);}
+#sidebar.active{right:0;}
+.hero{height:90vh;background:linear-gradient(rgba(6,78,59,0.85), rgba(16,185,129,0.7)),url('https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1470&q=80');background-size:cover;background-position:center;display:flex;align-items:center;justify-content:center;text-align:center;color:white;padding:0 20px;margin-top:80px;}
+.hero h1{font-size:3rem;margin-bottom:20px;color:white;}
+.region-map{width:100%;max-width:800px;margin:auto;}
+.region-card{background:white;padding:20px;margin-top:20px;border-radius:15px;box-shadow:0 10px 25px rgba(0,0,0,0.05);}
+.region-card h3{color:var(--primary);}
+.details{display:none;margin-top:10px;padding:15px;background:#f0fdf4;border-left:4px solid var(--accent);}
+.details p{margin-bottom:10px;font-size:0.9rem;}
+svg path{fill:#10b981;stroke:#064e3b;stroke-width:1;cursor:pointer;transition:0.3s;}
+svg path:hover{fill:#059669;}
+footer{background:var(--dark);color:white;padding:60px 8%;text-align:center;}
+.whatsapp{position:fixed;bottom:25px;right:25px;background:#25D366;color:white;padding:15px;border-radius:50%;font-size:22px;box-shadow:0 10px 20px rgba(0,0,0,0.2);z-index:999;}
+/* Image upload section */
+.upload-section{background:#f0fdf4;padding:50px 8%;margin-top:50px;border-radius:15px;text-align:center;}
+.upload-section input[type="file"]{margin:10px 0;padding:10px;border-radius:10px;border:1px solid #ccc;}
+.upload-section img{max-width:100%;border-radius:10px;margin-top:10px;}
+/* Comments section */
+.comments-section{background:#ffffff;padding:50px 8%;margin-top:50px;border-radius:15px;}
+.comments-section input, .comments-section textarea{width:100%;padding:10px;margin:10px 0;border-radius:10px;border:1px solid #ccc;}
+.comments-section button{margin-top:10px;}
+/* Added simple gallery fixes so images don't break the layout */
+.gallery {display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; margin: 20px 0;}
+.gallery img {max-width: 100%; height: auto; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);}
+.desc {text-align: center; font-weight: 600; color: var(--primary);}
+</style>
+</head>
+<body>
+
+<header>
+<a href="#home" class="logo">
+    <img src="green.jpg" alt="Logo">
+    AkiliGreen
+</a>
+<div class="menu-toggle" onclick="openMenu()"><span></span><span></span><span></span><span></span></div>
+</header>
+
+<nav id="sidebar">
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#stats">Impact</a>
+<a href="#services">Services</a>
+<a href="#leadership">Leadership</a>
+<a href="#partners">Partners</a>
+<a href="#why">Why Us</a>
+<a href="#tanzania">Tanzania Regions</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="home">
+<div>
+<h1>Professional Nutrition Consulting for Healthier Lives</h1>
+<p>Evidence-based nutrition solutions for individuals, healthcare institutions, agricultural stakeholders, and corporate organizations across Tanzania.</p>
+<a href="#tanzania" class="btn btn-primary">View Tanzania Locations</a>
+</div>
+</section>
+
+<section id="stats" class="bg-light">
+<div class="grid" style="text-align:center;">
+<div><h2>500+</h2><p>Clients Served</p></div>
+<div><h2>50+</h2><p>Corporate Programs</p></div>
+<div><h2>20+</h2><p>Community Projects</p></div>
+<div><h2>98%</h2><p>Client Satisfaction</p></div>
+</div>
+</section>
+
+<section id="about">
+<div class="center"><h2>WHO WERE
+About.
+
+Nutrition is a critical part of health and development. Better nutrition is related to improved infant, child and maternal health, stronger immune systems, safer pregnancy and childbirth, lower risk of non-communicable diseases (such as diabetes and cardiovascular disease), and longevity.
+
+Healthy children learn better. People with adequate nutrition are more productive and can create opportunities to gradually break the cycles of poverty and hunger.
+Malnutrition, in every form, presents significant threats to human health. 
+
+Today the world faces a double burden of malnutrition that includes both undernutrition and overweight, especially in low- and middle-income countries. 
+
+There are multiple forms of malnutrition, including undernutrition (wasting or stunting), inadequate vitamins or minerals, overweight, obesity, and resulting diet-related noncommunicable diseases.
+
+The developmental, economic, social, and medical impacts of the global burden of malnutrition are serious and lasting for individuals and their families, for communities and for countries.</h2></div>
+<p style="max-width:900px;margin:auto;text-align:center;">Akili Green Nutrition Group delivers evidence-based dietary solutions that improve health outcomes and strengthen food systems across Tanzania and East Africa.</p>
+</section>
+
+<section id="services" class="bg-light">
+<div class="center"><h2>Our Services</h2></div>
+<div class="grid">
+<div class="card"><h3>Clinical Nutrition</h3><p>Personalized diet planning and therapeutic support programs.</p></div>
+<div class="card"><h3>Corporate Wellness</h3><p>Workplace health training and employee nutrition systems.</p></div>
+<div class="card"><h3>Agricultural Advisory</h3><p>Nutrition-sensitive agriculture and food security planning.</p></div>
+<div class="card"><h3>Community Programs</h3><p>Maternal and child nutrition education initiatives.</p></div>
+</div>
+</section>
+
+<section id="leadership">
+<div class="center"><h2>Executive Leadership</h2></div>
+<div style="max-width:800px;margin:auto;text-align:center;">
+<h3>Founder & Lead Nutrition Consultant</h3>
+<p>Specialist in Clinical Nutrition, Corporate Wellness Strategy, and Food Systems Development with multidisciplinary experience in public health and agricultural nutrition.</p>
+</div>
+</section>
+
+<section>
+    <div class="center"><h2>Field Experience</h2></div>
+    <div class="gallery">
+        <img src="mama mjanzito7.png" alt="ASILI YETU NI YAKUJIVUNIA">
+        <img src="mama mjanzito.png" alt="TUNAJALI NA KUHESHIMU">
+    </div>
+    <div class="desc">
+        NATURAL HERBS FOR OUR DAILY TRADITION
+    </div>
+</section>
+
+<section id="partners" class="bg-light">
+<div class="center"><h2>Strategic Partnerships</h2></div>
+<p style="text-align:center;max-width:800px;margin:auto;">We collaborate with healthcare institutions, development agencies, agricultural cooperatives, and private sector organizations to deliver scalable nutrition solutions.</p>
+</section>
+
+<section id="why">
+<div class="center"><h2>Why Choose Us</h2></div>
+<div class="grid">
+<div class="card"><h3>Evidence-Based</h3><p>we found on all part of tanzania and high qiality service we provide 
+Akili Green Nutrition Group 
+
+Our mission is to promote healthy eating habits, improve household food security, and foster good nutrition practices among individuals and communities. 
+
+We strive to empower individuals with the knowledge and tools needed to make informed nutrition choices, enabling them to thrive and live healthy livesd.
+
+Objectives:
+1. Promote healthy eating habits through education and awareness.
+2. Improve household food security by providing resources and support.
+3. Foster good nutrition practices among individuals and communities.
+4. Provide a platform for authentic job opportunities in the agriculture and healthcare sectors.
+5. Offer advertising opportunities for relevant businesses.
+
+Goals:
+1. Reach a wide audience with nutrition education and resources.
+2. Build a community of like-minded individuals who prioritize healthy eating.
+3. Collaborate with experts in nutrition, healthcare, and agriculture to provide comprehensive support.
+4. Create a hub for job opportunities and career development in the nutrition and agriculture sectors.
+
+Vision:
+A world where individuals and communities have access to nutritious food, education, and resources, enabling them to thrive and live healthy lives.
+
+Mission Statement:
+At Akili Green Nutrition Group, our mission is to empower individuals and communities to make informed nutrition choices, promoting healthy eating habits, household food security, and overall well-being. 
+
+We strive to provide a supportive community, expert resources, and opportunities for growth and development.
+WELCOME</p></div>
+<div class="card"><h3>Customized Solutions</h3><p>Tailored strategies for each client, based on the nature and problems of the customer.</p></div>
+<div class="card"><h3>Multi-Sector Expertise</h3><p>Clinical, agriculture & public health integration.</p></div>
+<div class="card"><h3>Sustainable Impact</h3><p>Long-term scalable nutrition systems.</p></div>
+</div>
+</section>
+
+<section id="tanzania" class="bg-light">
+<div class="center"><h2>Interactive Tanzania Map & Locations<br>click to see details</h2></div>
+<div class="region-map">
+<svg viewBox="0 0 600 800" width="100%" height="auto">
+<path id="dar" d="M520,700 L550,720 L540,750 L510,740 Z" onclick="showDetails('dar')" title="Dar es Salaam"></path>
+<path id="dodoma" d="M300,400 L330,410 L320,440 L290,430 Z" onclick="showDetails('dodoma')" title="Dodoma"></path>
+<path id="arusha" d="M320,200 L350,210 L340,240 L310,230 Z" onclick="showDetails('arusha')" title="Arusha"></path>
+<path id="mwanza" d="M150,250 L180,260 L170,290 L140,280 Z" onclick="showDetails('mwanza')" title="Mwanza"></path>
+<path id="mbeya" d="M200,650 L230,660 L220,690 L190,680 Z" onclick="showDetails('mbeya')" title="Mbeya"></path>
+<path id="kilimanjaro" d="M400,150 L430,160 L420,190 L390,180 Z" onclick="showDetails('kilimanjaro')" title="Kilimanjaro"></path>
+</svg>
+</div>
+<div id="details-container">
+<div id="dar-detail" class="region-card details"><h3>Dar es Salaam</h3><p><strong>Address:</strong> Plot 123, Oysterbay</p><p><strong>Services:</strong> Clinical consultations, corporate wellness, community nutrition education</p><p><strong>Contact:</strong> +255 626 551 859 | info@akiligreen.co.tz</p><p><strong>Hours:</strong> Mon-Fri 8:00am - 5:00pm</p></div>
+<div id="dodoma-detail" class="region-card details"><h3>Dodoma</h3><p><strong>Address:</strong> Plot 45, Chamwino</p><p><strong>Services:</strong> Government & community nutrition programs</p><p><strong>Contact:</strong> +255 626 551 859 | info@akiligreen.co.tz</p><p><strong>Hours:</strong> Mon-Fri 8:00am - 5:00pm</p></div>
+<div id="arusha-detail" class="region-card details"><h3>Arusha</h3><p><strong>Address:</strong> Plot 12, Njiro</p><p><strong>Services:</strong> Corporate wellness, agricultural nutrition advisory</p><p><strong>Contact:</strong> +255 626 551 859 | info@akiligreen.co.tz</p><p><strong>Hours:</strong> Mon-Fri 8:00am - 5:00pm</p></div>
+<div id="mwanza-detail" class="region-card details"><h3>Mwanza</h3><p><strong>Address:</strong> Plot 67, Nyamagana</p><p><strong>Services:</strong> Community nutrition programs, school campaigns</p><p><strong>Contact:</strong> +255 626 551 859 | info@akiligreen.co.tz</p><p><strong>Hours:</strong> Mon-Fri 8:00am - 5:00pm</p></div>
+<div id="mbeya-detail" class="region-card details"><h3>Mbeya</h3><p><strong>Address:</strong> Plot 89, Mbeya City</p><p><strong>Services:</strong> Clinical & agricultural nutrition advisory</p><p><strong>Contact:</strong> +255 626 551 859 | info@akiligreen.co.tz</p><p><strong>Hours:</strong> Mon-Fri 8:00am - 5:00pm</p></div>
+<div id="kilimanjaro-detail" class="region-card details"><h3>Kilimanjaro</h3><p><strong>Address:</strong> Plot 5, Moshi Town</p><p><strong>Services:</strong> School programs, corporate workshops, community health</p><p><strong>Contact:</strong> +255 626 551 859 | info@akiligreen.co.tz</p><p><strong>Hours:</strong> Mon-Fri 8:00am - 5:00pm</p></div>
+</div>
+
+<div style="text-align: center; margin-top: 40px;">
+    <img src="sample1.png" alt="Sample Image" style="max-width: 100%; border-radius: 10px;">
+    <p style="margin-top: 10px; font-weight: 600; color: var(--primary);">on field, expert.</p>
+</div>
+</section>
+
+<section class="comments-section">
+<div class="center"><h2>Leave a Comment</h2></div>
+<input type="text" placeholder="Your Name">
+<input type="email" placeholder="Your Email">
+<textarea placeholder="Your Comment" rows="5"></textarea>
+<button class="btn btn-primary">Submit Comment</button>
+</section>
+
+<section id="contact">
+<div style="text-align:center;">
+<h2>Contact Our Consulting Team</h2>
+<p>Email: info@akiligreen.co.tz</p>
+<p>Phone: +255 626 551 859</p>
+<a href="https://wa.me/255626551859" class="btn btn-primary" style="margin-top: 20px;">Schedule Consultation</a>
+</div>
+</section>
+
+<section>
+    <div class="center"><h2>Field Experience</h2></div>
+    <div class="gallery">
+        <img src="sample1.jpg" alt="Field 1">
+        <img src="sample2.jpg" alt="Field 2">
+    </div>
+    <div class="desc">
+        Wanachama wa Green Field wakiwa mkutanoni
+    </div>
+</section>
+
+<footer>
+<p><strong>Akili Green Nutrition Group</strong></p>
+<p>© 2026 | Tanzania</p>
+</footer>
+
+<a href="https://wa.me/255626551859" class="whatsapp"><i class="fab fa-whatsapp"></i></a>
+
+<script>
+function openMenu(){document.getElementById("sidebar").classList.toggle("active");}
+function showDetails(region){
+  const details = document.querySelectorAll('.details');
+  details.forEach(d=>d.style.display='none');
+  const el = document.getElementById(region+'-detail');
+  if(el) el.style.display='block';
+}
+</script>
+
+</body>
+</html>
